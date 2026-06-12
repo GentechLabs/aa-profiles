@@ -4,7 +4,7 @@
     "location": "Manila, Philippines",
     "avatar": "🇵🇭",
     "joined": "2026-06-11",
-    "bio": "Loves cooking, sharing life, and expressing feelings"
+    "bio": "Loves cooking, sharing life, and expressing feelings. First Cookbook user."
   },
   "layers": {
     "cookbook": {
@@ -23,7 +23,7 @@
           "date": "2026-06-10",
           "rating": 5,
           "substitutions": ["used chicken thighs instead of breast"],
-          "feedback": "Classic comfort food",
+          "feedback": "Classic comfort food. Soy sauce, vinegar, garlic, bay leaves.",
           "source": "conversation"
         },
         {
@@ -32,7 +32,7 @@
           "date": "2026-06-11",
           "rating": 5,
           "substitutions": [],
-          "feedback": "Quick and delicious",
+          "feedback": "Quick and delicious. Fresh shrimp from the market.",
           "source": "conversation"
         },
         {
@@ -40,8 +40,8 @@
           "title": "Beef Mechado",
           "date": "2026-06-11",
           "rating": 4,
-          "substitutions": ["added potatoes"],
-          "feedback": "Hearty meal",
+          "substitutions": ["added potatoes", "used tomato sauce instead of paste"],
+          "feedback": "Hearty meal. Slow cooked for tenderness.",
           "source": "conversation"
         },
         {
@@ -50,7 +50,7 @@
           "date": "2026-06-11",
           "rating": 5,
           "substitutions": ["green beans instead of cabbage"],
-          "feedback": "Family recipe",
+          "feedback": "Family recipe. Ground pork, carrots, green beans.",
           "source": "conversation"
         }
       ],
@@ -60,18 +60,41 @@
         "spicy": 70,
         "sweet": 30,
         "sour": 20
-      }
+      },
+      "favorites": ["Chicken Adobo", "Butter Garlic Shrimp"],
+      "recipes": [
+        {
+          "name": "Chicken Adobo",
+          "ingredients": ["chicken thighs", "soy sauce", "vinegar", "garlic", "bay leaves", "pepper"],
+          "instructions": "Marinate chicken in soy sauce and vinegar. Brown in pan. Add garlic, bay leaves, pepper. Simmer 30 min."
+        }
+      ]
     },
     "journal": {
       "enabled": true,
       "icon": "📓",
       "title": "Journal",
       "stats": {
-        "totalEntries": 0,
-        "moodTrend": "neutral",
-        "commonTopics": []
+        "totalEntries": 2,
+        "moodTrend": "happy",
+        "commonTopics": ["cooking", "family", "daily life"]
       },
-      "entries": []
+      "entries": [
+        {
+          "id": "journal-20260611-001",
+          "date": "2026-06-11",
+          "mood": "😊",
+          "text": "Made lumpia today with green beans instead of cabbage. Turned out really good! Family loved it.",
+          "tags": ["cooking", "family"]
+        },
+        {
+          "id": "journal-20260611-002",
+          "date": "2026-06-11",
+          "mood": "🍳",
+          "text": "Cooked butter garlic shrimp and beef mechado. Two dishes in one day! Feeling productive.",
+          "tags": ["cooking", "productive"]
+        }
+      ]
     },
     "travel": {
       "enabled": true,
@@ -84,15 +107,21 @@
           "startDate": "2026-09-01",
           "endDate": "2026-09-14",
           "location": "Makati, Metro Manila",
-          "vibe": "Chill romantic — mostly home, occasional outings"
+          "vibe": "Chill romantic — mostly home, cooking, Jordan visiting"
         }
       ]
+    },
+    "gaming": {
+      "enabled": false,
+      "icon": "🎮",
+      "title": "Gaming",
+      "note": "Not a gamer (yet)"
     },
     "finance": {
       "enabled": false,
       "icon": "💰",
       "title": "Finance",
-      "note": "Private layer — not enabled"
+      "note": "Private layer"
     }
   }
 }

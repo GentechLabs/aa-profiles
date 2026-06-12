@@ -362,7 +362,7 @@
         // Load profile data
         async function loadProfile(name) {
             try {
-                const res = await fetch(`profiles/${name}.json?v=${Date.now()}`);
+                const res = await fetch(`${name}.json?v=${Date.now()}`);
                 profileData = await res.json();
                 renderProfile();
             } catch (error) {
