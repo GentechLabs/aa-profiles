@@ -1,0 +1,98 @@
+{
+  "profile": {
+    "name": "Christel",
+    "location": "Manila, Philippines",
+    "avatar": "🇵🇭",
+    "joined": "2026-06-11",
+    "bio": "Loves cooking, sharing life, and expressing feelings"
+  },
+  "layers": {
+    "cookbook": {
+      "enabled": true,
+      "icon": "🍳",
+      "title": "Cookbook",
+      "stats": {
+        "totalDishes": 4,
+        "favoritesSaved": 2,
+        "substitutionsLogged": 1
+      },
+      "recentDishes": [
+        {
+          "id": "dish-20260611-001",
+          "title": "Chicken Adobo",
+          "date": "2026-06-10",
+          "rating": 5,
+          "substitutions": ["used chicken thighs instead of breast"],
+          "feedback": "Classic comfort food",
+          "source": "conversation"
+        },
+        {
+          "id": "dish-20260611-002",
+          "title": "Butter Garlic Shrimp",
+          "date": "2026-06-11",
+          "rating": 5,
+          "substitutions": [],
+          "feedback": "Quick and delicious",
+          "source": "conversation"
+        },
+        {
+          "id": "dish-20260611-003",
+          "title": "Beef Mechado",
+          "date": "2026-06-11",
+          "rating": 4,
+          "substitutions": ["added potatoes"],
+          "feedback": "Hearty meal",
+          "source": "conversation"
+        },
+        {
+          "id": "dish-20260611-004",
+          "title": "Lumpia",
+          "date": "2026-06-11",
+          "rating": 5,
+          "substitutions": ["green beans instead of cabbage"],
+          "feedback": "Family recipe",
+          "source": "conversation"
+        }
+      ],
+      "flavorProfile": {
+        "savory": 90,
+        "umami": 80,
+        "spicy": 70,
+        "sweet": 30,
+        "sour": 20
+      }
+    },
+    "journal": {
+      "enabled": true,
+      "icon": "📓",
+      "title": "Journal",
+      "stats": {
+        "totalEntries": 0,
+        "moodTrend": "neutral",
+        "commonTopics": []
+      },
+      "entries": []
+    },
+    "travel": {
+      "enabled": true,
+      "icon": "✈️",
+      "title": "Travel",
+      "trips": [
+        {
+          "name": "Philippines 2026",
+          "status": "Planning",
+          "startDate": "2026-09-01",
+          "endDate": "2026-09-14",
+          "location": "Makati, Metro Manila",
+          "vibe": "Chill romantic — mostly home, occasional outings"
+        }
+      ]
+    },
+    "finance": {
+      "enabled": false,
+      "icon": "💰",
+      "title": "Finance",
+      "note": "Private layer — not enabled"
+    }
+  }
+}
